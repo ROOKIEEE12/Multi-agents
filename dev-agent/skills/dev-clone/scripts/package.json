@@ -1,0 +1,12 @@
+{
+  "name": "dev-agent-clone-tools",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright/CDP extraction and pixelmatch/DOM verification scripts for dev-agent dev-clone v2.0",
+  "dependencies": {
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.58.0",
+    "pngjs": "^7.0.0"
+  }
+}

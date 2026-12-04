@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Shield frame with ~10% outer margin -->
+  <path d="M64 14 L106 30 V62 C106 88 87 106 64 114 C41 106 22 88 22 62 V30 Z" stroke="#F59E0B" stroke-width="6.5" stroke-linejoin="round" fill="#0F172A" fill-opacity="0.14"/>
+  <!-- Magnifying lens / probe ring -->
+  <circle cx="60" cy="59" r="19" stroke="#38BDF8" stroke-width="6"/>
+  <line x1="74" y1="73" x2="88" y2="87" stroke="#38BDF8" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Check / crack test glyph inside lens -->
+  <path d="M51 59 L57.5 65.5 L70 52.5" stroke="#10B981" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

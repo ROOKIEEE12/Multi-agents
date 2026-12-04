@@ -1,0 +1,13 @@
+{
+  "name": "test-agent",
+  "displayName": "Test Agent",
+  "description": "Isolated Principal QA & Production Gatekeeper agent completely separated from dev-agent. Stress-tests code in a clean-room environment with zero-false-pass rigor and produces a blind Problem Report for dev-agent.",
+  "version": "1.1.0",
+  "author": "amitg",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run test-agent in an isolated environment on this project and give a blind Problem Report for dev-agent",
+    "Stress-test this module with zero false-pass tolerance (boundaries, concurrency, state rollbacks, security)",
+    "Verify dev-agent's fixes in a clean-room environment without exposing private test cases"
+  ]
+}

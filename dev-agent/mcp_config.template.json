@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dev-agent-security": {
+      "command": "python",
+      "args": [
+        "-u",
+        "{{PLUGIN_DIR}}/mcp/security_server.py"
+      ]
+    }
+  }
+}

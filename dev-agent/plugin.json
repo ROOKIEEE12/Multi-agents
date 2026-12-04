@@ -1,0 +1,13 @@
+{
+  "name": "dev-agent",
+  "displayName": "Dev Agent",
+  "description": "Security-first Full-Lifecycle Software Developer v2.0: Single-Loop Builder + 3-Gate Adversarial Security Firewall with pre-install slopsquatting/OSV supply-chain checks, Python/JS AST security oracle, SCAFFOLD-CEGIS monotonicity snapshots, isolated Spec-Test & Red-Team auditors, and CI/CD deploy gates.",
+  "version": "2.0.0",
+  "author": "amitg",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Plan and architect a new feature with security invariants, DB schema, API contracts, and spec-locked tests",
+    "Run the Adversarial Security Firewall and code review on my repository or git diff",
+    "Set up Docker, GitHub Actions CI/CD, and deploy readiness checks for this project"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "research-agent-academic": {
+      "command": "python",
+      "args": [
+        "-u",
+        "{{PLUGIN_DIR}}/mcp/academic_server.py"
+      ]
+    },
+    "research-agent-memory": {
+      "command": "python",
+      "args": [
+        "-u",
+        "{{PLUGIN_DIR}}/mcp/memory_server.py"
+      ]
+    }
+  }
+}

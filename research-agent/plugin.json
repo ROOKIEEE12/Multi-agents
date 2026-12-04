@@ -1,0 +1,13 @@
+{
+  "name": "research-agent",
+  "displayName": "Research Agent",
+  "description": "High-accuracy AI research agent v2.0 with open-access full-text reading, PubMed & ClinicalTrials.gov integration, programmatic DOI/URL/retraction verification, deterministic authority/recency scoring, skeptic audit gate, persistent SQLite memory, and HTML/PDF/DOCX export.",
+  "version": "2.0.0",
+  "author": "amitg",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Deep research: compare RAG vs long-context LLMs with academic citations and export to PDF",
+    "Search my research knowledge base and show past sessions",
+    "Literature review: latest breakthroughs in solid-state batteries (cite in IEEE)"
+  ]
+}

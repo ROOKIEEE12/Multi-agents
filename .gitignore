@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+plugin_data/
+snapshots/
+*.db
+.env
+.env.local
+mcp_config.json
+*.log
+.DS_Store
+Thumbs.db

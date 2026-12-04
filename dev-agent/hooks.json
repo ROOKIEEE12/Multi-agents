@@ -1,0 +1,17 @@
+{
+  "deploy-safety-gate": {
+    "enabled": false,
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -u scripts/safety_gate.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
